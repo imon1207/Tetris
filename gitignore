@@ -1,0 +1,16 @@
+# Build outputs
+tetris
+*.exe
+*.o
+
+# Runtime-generated data
+highscore.dat
+
+# Windows SDL DLLs (download separately — see README)
+*.dll
+
+# Static libs and linker scripts (install SDL2 via package manager instead)
+libs/
+
+# Editor config
+.vscode/
